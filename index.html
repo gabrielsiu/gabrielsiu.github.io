@@ -1,92 +1,732 @@
-<!DOCTYPE HTML>
-<!--
-	Strata by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Gabriel Siu</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel='icon' href='favicon.ico' type='image/x-icon' />
-		<link rel="stylesheet" href="assets/css/main.css" />
-	</head>
-	<body class="is-preload">
-		<!-- Header -->
-		<header id="header">
-			<div class="inner">
-				<h1><strong>Gabriel Siu</strong>
-				<h1>iOS Software Engineer</h1>
-			</div>
-		</header>
-		
-		<!-- Main -->
-		<div id="main">
-			<section id="aboutMe">
-				<header class="major">
-					<h2>👋 Hello!</h2>
-				</header>
-				<p class="bio">I'm Gabriel, an iOS Engineer for TD, and UWaterloo Computer Engineering grad. I'm interested in all areas of software development, though iOS development is my primary passion. When I'm not working or tinkering with iOS apps/tweaks, you can find me working out at the gym, partaking in pickleball or dragonboating, getting carried in League, practicing SSBM tech skill, or watching anime / reading manga.</p>
-			</section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gabriel Siu</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0D0F14;
+    --surface: #151822;
+    --surface-2: #1B1F2A;
+    --border: #262B38;
+    --text: #EDEEF2;
+    --text-muted: #9096A6;
+    --accent: #6C7CF0;
+    --accent-soft: rgba(108,124,240,0.14);
+    --amber: #F0A860;
+    --amber-soft: rgba(240,168,96,0.12);
+    --display: 'Space Grotesk', sans-serif;
+    --body: 'Inter', sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --rail-w: 220px;
+    --maxw: 860px;
+  }
 
-			<section id="experience">
-				<h2>💼 Experience</h2>
-				<a href="https://www.td.com" target="_blank"><span class="image left"><img src="images/logos/td.jpg" alt="" /></span></a><h3>iOS Engineer</h3><h4>TD · Permanent Full-time</h4><p>June 2023 - Present</p>
-				<a href="https://www.faire.com/" target="_blank"><span class="image left"><img src="images/logos/faire.jpg" alt="" /></span></a><h3>iOS Engineer</h3><h4>Faire · Co-op</h4><p>Sept. 2022 - Dec. 2022</p>
-				<a href="https://pivot.co/" target="_blank"><span class="image left"><img src="images/logos/pivot.jpg" alt="" /></span></a><h3>iOS Engineer</h3><h4>Pivot · Co-op</h4><p>Jan. 2022 - Apr. 2022</p>
-				<a href="https://www.intuit.com" target="_blank"><span class="image left"><img src="images/logos/intuit.jpg" alt="" /></span></a><h3>iOS Developer</h3><h4>Intuit · Co-op</h4><p>May 2021 - Aug. 2021</p>
-				<a href="https://www.td.com" target="_blank"><span class="image left"><img src="images/logos/td.jpg" alt="" /></span></a><h3>iOS Developer</h3><h4>TD · Co-op</h4><p>Sept. 2020 - Dec. 2020</p>
-				<a href="https://www.zemind.ca" target="_blank"><span class="image left"><img src="images/logos/zemind.jpg" alt="" /></span></a><h3>iOS & Back-End Developer</h3><h4>ZeMind Studios · Co-op</h4><p>Jan. 2020 - Apr. 2020</p>
-				<a href="https://clearbridgemobile.com" target="_blank"><span class="image left"><img src="images/logos/clearbridge.jpg" alt="" /></span></a><h3>iOS Developer</h3><h4>Clearbridge Mobile · Co-op</h4><p>May 2019 - Aug. 2019</p>
-			</section>
+  *{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; background: #0D0F14; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior: auto; }
+    *{ animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
+  }
 
-			<section id="projects">
-				<h2>📦 Projects</h2>
-				<div class="row">
-					<article class="col-6 col-12-xsmall work-item">
-						<a href="https://pocketggapp.github.io/" target="_blank" class="image fit thumb"><img src="images/thumbs/pocketgg.png" alt="" /></a>
-						<h3>pocketgg</h3>
-						<h4>A native iOS mobile client for the <a href="https://start.gg/" target="_blank" target="_blank">start.gg</a> website</h4>
-					</article>
-					<article class="col-6 col-12-xsmall work-item">
-						<a href="https://repo.twickd.com/get/com.twickd.gabriel-siu.stickynote" target="_blank" class="image fit thumb"><img src="images/thumbs/stickynote.jpg" alt="" /></a>
-						<h3>StickyNote</h3>
-						<h4>An iOS runtime modification which adds a virtual sticky note to your device's lock screen</h4>
-					</article>
-				</div>
-			</section>
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
 
-			<section id="contact">
-				<h2>Contact</h2>
-				<p>Please feel free to reach out if you want to chat or have any questions!</p>
-				<ul class="actions">
-					<li><a href="mailto:gabrielsiu01@gmail.com" class="button">Get in Touch</a></li>
-				</ul>
-			</section>
-		</div>
+  a{ color: inherit; text-decoration: none; }
 
-		<!-- Footer -->
-		<footer id="footer">
-			<div class="inner">
-				<ul class="icons">
-					<li><a href="https://github.com/gabrielsiu" target="_blank" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-					<li><a href="https://www.linkedin.com/in/gabrielsiu" target="_blank" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
-					<li><a href="https://x.com/gabrielsiu_dev" target="_blank" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-					<li><a href="mailto:gabrielsiu01@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
-				</ul>
-				<ul class="copyright">
-					<li>&copy; 2025 Gabriel Siu</li><li>Design: <a href="http://html5up.net" target="_blank">HTML5 UP</a></li>
-				</ul>
-			</div>
-		</footer>
+  ::selection{ background: var(--accent-soft); color: var(--text); }
 
-		<!-- Scripts -->
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.poptrox.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-	</body>
+  /* ---------- Layout shell ---------- */
+  .layout{
+    display: grid;
+    grid-template-columns: var(--rail-w) 1fr;
+    min-height: 100vh;
+  }
+
+  /* ---------- Nav rail ---------- */
+  .rail{
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 40px 28px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .rail-top .mark{
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: -0.01em;
+  }
+  .rail-top .mark span{ color: var(--accent); }
+  .rail-top .role-tag{
+    font-family: var(--mono);
+    font-size: 0.7rem;
+    color: var(--text-muted);
+    margin-top: 6px;
+    letter-spacing: 0.02em;
+  }
+
+  .rail-nav{
+    margin-top: 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .rail-nav a{
+    position: relative;
+    font-family: var(--mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    padding: 9px 0 9px 18px;
+    border-left: 1px solid var(--border);
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .rail-nav a .idx{ color: var(--text-muted); margin-right: 10px; opacity: 0.6; }
+  .rail-nav a:hover{ color: var(--text); border-color: var(--text-muted); }
+  .rail-nav a.active{ color: var(--text); border-color: var(--accent); }
+  .rail-nav a.active .idx{ color: var(--accent); opacity: 1; }
+
+  .rail-bottom{
+    display: flex;
+    gap: 14px;
+  }
+  .rail-bottom a{
+    width: 34px; height: 34px;
+    display: flex; align-items: center; justify-content: center;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text-muted);
+    transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+  .rail-bottom a:hover{ border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+  .rail-bottom svg{ width: 16px; height: 16px; }
+
+  .rail-toggle{ display:none; }
+
+  /* ---------- Main content ---------- */
+  main{ min-width: 0; background: var(--bg); }
+  .section{
+    padding: 96px 56px;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    background: var(--bg);
+  }
+  .section + .section{ border-top: 1px solid var(--border); }
+
+  .eyebrow{
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--accent);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .eyebrow::before{
+    content: "";
+    width: 20px; height: 1px;
+    background: var(--accent);
+  }
+
+  h2.title{
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    margin: 0 0 28px;
+    letter-spacing: -0.01em;
+  }
+
+  /* ---------- Hero ---------- */
+  #hero{
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+  #hero .hero-top{
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+  #hero .avatar{
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid var(--border);
+    background: var(--surface);
+  }
+  #hero .avatar-fallback{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 1.3rem;
+    color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #hero .greeting{
+    font-family: var(--mono);
+    font-size: 0.85rem;
+    color: var(--amber);
+    margin-bottom: 20px;
+  }
+  #hero h1{
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(2.4rem, 6vw, 4rem);
+    line-height: 1.05;
+    margin: 0 0 10px;
+    letter-spacing: -0.02em;
+  }
+  #hero .subrole{
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+    color: var(--accent);
+    margin: 0;
+  }
+  #hero .bio{
+    font-size: 1.02rem;
+    color: var(--text-muted);
+    max-width: 60ch;
+  }
+  @media (max-width: 640px){
+    #hero .hero-top{ gap: 18px; }
+    #hero .avatar{ width: 76px; height: 76px; }
+  }
+
+  /* ---------- Experience: changelog ---------- */
+  .changelog{ list-style: none; margin: 0; padding: 0; }
+  .release{
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    gap: 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--border);
+    align-items: flex-start;
+  }
+  .release:first-child{ border-top: none; }
+  .release .version{
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    color: var(--accent);
+    padding-top: 4px;
+  }
+  .release .version .cur{
+    display:inline-block;
+    margin-left: 6px;
+    padding: 1px 6px;
+    font-size: 0.62rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 4px;
+    vertical-align: middle;
+  }
+  .release-body{ display:flex; gap: 16px; }
+  .release-logo{
+    width: 44px; height: 44px;
+    border-radius: 10px;
+    overflow: hidden;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .release-logo img{ width:100%; height:100%; object-fit: cover; display:block; }
+  .release-text h3{
+    font-family: var(--display);
+    font-size: 1.02rem;
+    margin: 0 0 2px;
+    font-weight: 600;
+  }
+  .release-text .company{
+    font-size: 0.9rem;
+    color: var(--text-muted);
+  }
+  .release-text .company a{ color: var(--text); border-bottom: 1px dotted var(--border); }
+  .release-text .company a:hover{ color: var(--accent); border-color: var(--accent); }
+  .release-text .dates{
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    margin-top: 6px;
+  }
+
+  /* ---------- Projects ---------- */
+  .projects-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  @media (max-width: 640px){ .projects-grid{ grid-template-columns: 1fr; } }
+  .project-card{
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--surface);
+    transition: border-color 0.25s ease, transform 0.25s ease;
+  }
+  .project-card:hover{ border-color: var(--accent); transform: translateY(-4px); }
+  .project-thumb{ aspect-ratio: 16/10; overflow:hidden; background: var(--surface-2); }
+  .project-thumb img{ width:100%; height:100%; object-fit: cover; display:block; }
+  .project-info{ padding: 18px 20px 22px; }
+  .project-info h3{
+    font-family: var(--display);
+    font-size: 1.05rem;
+    margin: 0 0 8px;
+  }
+  .project-info p{
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin: 0;
+  }
+  .project-info a{ color: var(--accent); border-bottom: 1px dotted var(--accent); }
+
+  /* ---------- Hobbies: split view ---------- */
+  .hobbies-split{
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    background: var(--surface);
+    min-height: 340px;
+  }
+  @media (max-width: 640px){
+    .hobbies-split{ grid-template-columns: 1fr; }
+  }
+  .hobby-list{
+    border-right: 1px solid var(--border);
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  @media (max-width: 640px){
+    .hobby-list{ border-right:none; border-bottom: 1px solid var(--border); flex-direction: row; overflow-x: auto; }
+    .hobby-item{ align-items: center; white-space: nowrap; flex-shrink: 0; }
+    .hobby-item svg{ margin-top: 0; }
+  }
+  .hobby-item{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    cursor: pointer;
+    border: 1px solid transparent;
+    background: transparent;
+    text-align: left;
+    font-family: var(--body);
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .hobby-item span{ overflow-wrap: break-word; }
+  .hobby-item svg{ width: 17px; height:17px; flex-shrink:0; opacity: 0.75; margin-top: 2px; }
+  .hobby-item:hover{ background: var(--surface-2); color: var(--text); }
+  .hobby-item.active{
+    background: var(--amber-soft);
+    color: var(--text);
+    border-color: rgba(240,168,96,0.35);
+  }
+  .hobby-item.active svg{ opacity: 1; color: var(--amber); }
+
+  .hobby-detail{
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .hobby-detail .hd-image{
+    width: 100%;
+    aspect-ratio: 4/3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--surface-2), var(--bg));
+    display:flex; align-items:center; justify-content:center;
+  }
+  .hobby-detail .hd-image img{ width:100%; height:100%; object-fit: cover; display:block; }
+  .hobby-detail .hd-image .placeholder{
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+  .hobby-detail h3{
+    font-family: var(--display);
+    font-size: 1.3rem;
+    margin: 0;
+  }
+  .hobby-detail p{
+    color: var(--text-muted);
+    margin: 0;
+    max-width: 60ch;
+  }
+
+  /* ---------- Contact ---------- */
+  #contact .title{ margin-bottom: 14px; }
+  #contact p{ color: var(--text-muted); max-width: 50ch; margin-bottom: 32px; }
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 24px;
+    background: var(--accent);
+    color: #0D0F14;
+    font-weight: 600;
+    border-radius: 10px;
+    font-size: 0.92rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .btn:hover{ transform: translateY(-2px); box-shadow: 0 10px 24px -8px var(--accent-soft); }
+
+  footer{
+    padding: 32px 56px 48px;
+    max-width: var(--maxw);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    background: var(--bg);
+  }
+
+  /* ---------- Reveal on scroll ---------- */
+  .reveal{ opacity: 0; transition: opacity 0.6s ease; }
+  .reveal.in{ opacity: 1; }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 860px){
+    .layout{ grid-template-columns: 1fr; }
+    .rail{
+      position: sticky;
+      height: auto;
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      z-index: 20;
+      background: rgba(13,15,20,0.9);
+      backdrop-filter: blur(10px);
+    }
+    .rail-nav{ display:none; }
+    .rail-bottom{ display:none; }
+    .rail-toggle{
+      display: inline-flex;
+      align-items:center; justify-content:center;
+      width: 36px; height:36px;
+      border:1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      background: none;
+    }
+    .section{ padding: 64px 22px; }
+    #hero{ padding-top: 56px; }
+    .release{ grid-template-columns: 1fr; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="layout">
+  <!-- Nav rail -->
+  <aside class="rail">
+    <div class="rail-top">
+      <div class="mark">Gabriel Siu</div>
+      <div class="role-tag">iOS Software Engineer</div>
+      <nav class="rail-nav" id="railNav">
+        <a href="#hero"><span class="idx">00</span>Intro</a>
+        <a href="#experience"><span class="idx">01</span>Experience</a>
+        <a href="#projects"><span class="idx">02</span>Projects</a>
+        <a href="#hobbies"><span class="idx">03</span>Hobbies</a>
+        <a href="#contact"><span class="idx">04</span>Contact</a>
+      </nav>
+    </div>
+    <div class="rail-bottom">
+      <a href="https://github.com/gabrielsiu" target="_blank" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.2c0 4.49 2.87 8.3 6.84 9.65.5.1.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.46-1.2-1.11-1.52-1.11-1.52-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.32.1-2.75 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.9-1.33 2.74-1.05 2.74-1.05.55 1.43.2 2.49.1 2.75.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.02 10.02 0 0 0 22 12.2C22 6.58 17.52 2 12 2z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/gabrielsiu" target="_blank" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM3.25 8.75h3.5V21h-3.5V8.75zM9.5 8.75h3.35v1.68h.05c.47-.88 1.6-1.8 3.3-1.8 3.53 0 4.18 2.32 4.18 5.34V21h-3.5v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9.5V8.75z"/></svg>
+      </a>
+      <a href="https://x.com/gabrielsiu_dev" target="_blank" aria-label="Twitter / X">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.9l-5.4-6.9L4.5 22H1.4l8.2-9.3L1 2h7l4.9 6.3L18.9 2zm-1.2 18h1.9L7.4 4h-2l12.3 16z"/></svg>
+      </a>
+      <a href="mailto:gcsiu@uwaterloo.ca" aria-label="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero / Intro -->
+    <section id="hero" class="section">
+      <div class="hero-top">
+        <img class="avatar" src="images/profile.jpg" alt="Gabriel Siu" onerror="this.outerHTML='&lt;div class=&quot;avatar avatar-fallback&quot;&gt;GS&lt;/div&gt;'" />
+        <div class="hero-text">
+          <h1>Gabriel Siu</h1>
+          <p class="subrole">iOS Software Engineer</p>
+        </div>
+      </div>
+      <p class="bio">Hello! I'm Gabriel, an iOS Engineer at TD, and UWaterloo Computer Engineering grad. I'm interested in all areas of software development, though iOS development is my primary passion. Outside of work you’ll usually find me at the gym, on the pickleball court, or in Summoner’s Rift getting carried.</p>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section reveal">
+      <div class="eyebrow">Changelog</div>
+      <h2 class="title">💼 Experience</h2>
+      <ul class="changelog">
+        <li class="release">
+          <div class="version">v1.0<span class="cur">current</span></div>
+          <div class="release-body">
+            <a class="release-logo" href="https://www.td.com" target="_blank"><img src="images/logos/td.jpg" alt="TD logo" /></a>
+            <div class="release-text">
+              <h3>iOS Engineer</h3>
+              <div class="company"><a href="https://www.td.com" target="_blank">TD</a> · Permanent Full-time</div>
+              <div class="dates">June 2023 — Present</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.6</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://www.faire.com/" target="_blank"><img src="images/logos/faire.jpg" alt="Faire logo" /></a>
+            <div class="release-text">
+              <h3>iOS Engineer</h3>
+              <div class="company"><a href="https://www.faire.com/" target="_blank">Faire</a> · Co-op</div>
+              <div class="dates">Sept. 2022 — Dec. 2022</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.5</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://pivot.co/" target="_blank"><img src="images/logos/pivot.jpg" alt="Pivot logo" /></a>
+            <div class="release-text">
+              <h3>iOS Engineer</h3>
+              <div class="company"><a href="https://pivot.co/" target="_blank">Pivot</a> · Co-op</div>
+              <div class="dates">Jan. 2022 — Apr. 2022</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.4</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://www.intuit.com" target="_blank"><img src="images/logos/intuit.jpg" alt="Intuit logo" /></a>
+            <div class="release-text">
+              <h3>iOS Developer</h3>
+              <div class="company"><a href="https://www.intuit.com" target="_blank">Intuit</a> · Co-op</div>
+              <div class="dates">May 2021 — Aug. 2021</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.3</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://www.td.com" target="_blank"><img src="images/logos/td.jpg" alt="TD logo" /></a>
+            <div class="release-text">
+              <h3>iOS Developer</h3>
+              <div class="company"><a href="https://www.td.com" target="_blank">TD</a> · Co-op</div>
+              <div class="dates">Sept. 2020 — Dec. 2020</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.2</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://www.zemind.ca" target="_blank"><img src="images/logos/zemind.jpg" alt="ZeMind Studios logo" /></a>
+            <div class="release-text">
+              <h3>iOS &amp; Back-End Developer</h3>
+              <div class="company"><a href="https://www.zemind.ca" target="_blank">ZeMind Studios</a> · Co-op</div>
+              <div class="dates">Jan. 2020 — Apr. 2020</div>
+            </div>
+          </div>
+        </li>
+        <li class="release">
+          <div class="version">v0.1</div>
+          <div class="release-body">
+            <a class="release-logo" href="https://clearbridgemobile.com" target="_blank"><img src="images/logos/clearbridge.jpg" alt="Clearbridge Mobile logo" /></a>
+            <div class="release-text">
+              <h3>iOS Developer</h3>
+              <div class="company"><a href="https://clearbridgemobile.com" target="_blank">Clearbridge Mobile</a> · Co-op</div>
+              <div class="dates">May 2019 — Aug. 2019</div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section reveal">
+      <div class="eyebrow">Releases</div>
+      <h2 class="title">📦 Projects</h2>
+      <div class="projects-grid">
+        <a class="project-card" href="https://pocketggapp.github.io/" target="_blank">
+          <div class="project-thumb"><img src="images/thumbs/pocketgg.png" alt="pocketgg screenshot" /></div>
+          <div class="project-info">
+            <h3>pocketgg</h3>
+            <p>A native iOS mobile client for the start.gg website.</p>
+          </div>
+        </a>
+        <a class="project-card" href="https://repo.twickd.com/get/com.twickd.gabriel-siu.stickynote" target="_blank">
+          <div class="project-thumb"><img src="images/thumbs/stickynote.jpg" alt="StickyNote screenshot" /></div>
+          <div class="project-info">
+            <h3>StickyNote</h3>
+            <p>An iOS runtime modification which adds a virtual sticky note to your device's lock screen.</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Hobbies -->
+    <section id="hobbies" class="section reveal">
+      <div class="eyebrow">Off the clock</div>
+      <h2 class="title">🎯 Hobbies</h2>
+      <div class="hobbies-split">
+        <div class="hobby-list" id="hobbyList" role="tablist" aria-label="Hobbies"></div>
+        <div class="hobby-detail" id="hobbyDetail"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section reveal">
+      <div class="eyebrow">Get in touch</div>
+      <h2 class="title">Contact</h2>
+      <p>Please feel free to reach out if you want to chat or have any questions!</p>
+      <a class="btn" href="mailto:gcsiu@uwaterloo.ca">
+        Get in touch
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </section>
+
+    <footer>
+      <span id="copyright"></span>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+
+  // ---------- Hobby data ----------
+  const hobbies = [
+    {
+      title: "Dragonboating",
+      icon: `<path d="M18 17a1 1 0 0 0-1 1v1a2 2 0 1 0 2-2z"/><path d="M20.97 3.61a.45.45 0 0 0-.58-.58C10.2 6.6 6.6 10.2 3.03 20.39a.45.45 0 0 0 .58.58C13.8 17.4 17.4 13.8 20.97 3.61"/><path d="m6.707 6.707 10.586 10.586"/><path d="M7 5a2 2 0 1 0-2 2h1a1 1 0 0 0 1-1z"/>`,
+      image: "images/thumbs/dragonboat.jpg",
+      description: "My go-to summer sport for the past few years, nothing beats the feeling of practicing, racing, and competing at regattas; all with awesome friends & teammates."
+    },
+    {
+      title: "Pickleball",
+      icon: `<circle cx="12" cy="12" r="6"/>`,
+      image: "images/thumbs/pickleball.jpg",
+      description: "I enjoy other racket sports like tennis, ping-pong and badminton, but pickleball is the one I've been hooked on to most recently. Currently trying to master the slice serve, and being able to land a tweener successfully in a real game."
+    },
+    {
+      title: "Cycling",
+      icon: `<circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/>`,
+      image: "images/thumbs/cycling.jpg",
+      description: "I don't cycle as often as I did when I was in high school, but I always make time for 1-2 cycling events each year, usually opting for the 50-60km routes."
+    },
+    {
+      title: "Anime",
+      icon: `<path d="M7 21h10"/><rect width="20" height="14" x="2" y="3" rx="2"/>`,
+      image: "images/thumbs/anime.jpg",
+      description: "Gone are the days of me being able to binge 2-3 seasons a week (and adding to my plan-to-watch list at an even faster rate), but I still enjoy the occasional seasonal series or sequel that catches my interest."
+    },
+    {
+      title: "Super Smash Bros. Melee",
+      icon: `<line x1="6" x2="10" y1="11" y2="11"/><line x1="8" x2="8" y1="9" y2="13"/><line x1="15" x2="15.01" y1="12" y2="12"/><line x1="18" x2="18.01" y1="10" y2="10"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/>`,
+      image: "images/thumbs/ssbm.jpg",
+      description: "As a (now retired) serial 1-2'er, my 'career' highlights are placing 5th at the Anime North 2019 SSBM event, and playing a doubles match on stream with my brother at GOML 2025."
+    }
+  ];
+
+  const listEl = document.getElementById('hobbyList');
+  const detailEl = document.getElementById('hobbyDetail');
+  let activeIndex = 0;
+
+  function renderList(){
+    listEl.innerHTML = hobbies.map((h, i) => `
+      <button class="hobby-item ${i === activeIndex ? 'active' : ''}" data-index="${i}" role="tab" aria-selected="${i === activeIndex}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${h.icon}</svg>
+        <span>${h.title}</span>
+      </button>
+    `).join('');
+
+    listEl.querySelectorAll('.hobby-item').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeIndex = parseInt(btn.dataset.index, 10);
+        renderList();
+        renderDetail();
+      });
+    });
+  }
+
+  function renderDetail(){
+    const h = hobbies[activeIndex];
+    detailEl.innerHTML = `
+      <div class="hd-image">
+        <img src="${h.image}" alt="${h.title}" onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\\'placeholder\\'>// add an image at ${h.image}</span>'" />
+      </div>
+      <h3>${h.title}</h3>
+      <p>${h.description}</p>
+    `;
+  }
+
+  renderList();
+  renderDetail();
+
+  // ---------- Scrollspy ----------
+  const navLinks = document.querySelectorAll('#railNav a');
+  const sections = Array.from(navLinks).map(a => document.querySelector(a.getAttribute('href')));
+
+  const spy = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting){
+        const id = '#' + entry.target.id;
+        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+      }
+    });
+  }, { rootMargin: '-40% 0px -50% 0px' });
+
+  sections.forEach(s => s && spy.observe(s));
+
+  // ---------- Reveal on scroll ----------
+  const revealEls = document.querySelectorAll('.reveal');
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting){
+        entry.target.classList.add('in');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  revealEls.forEach(el => revealObserver.observe(el));
+
+  // ---------- Footer year ----------
+  document.getElementById('copyright').textContent = '© ' + new Date().getFullYear() + ' Gabriel Siu';
+
+})();
+</script>
+</body>
 </html>
