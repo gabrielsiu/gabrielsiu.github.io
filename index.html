@@ -707,16 +707,26 @@
   const navLinks = document.querySelectorAll('#railNav a');
   const sections = Array.from(navLinks).map(a => document.querySelector(a.getAttribute('href')));
 
-  const spy = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting){
-        const id = '#' + entry.target.id;
-        navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
-      }
-    });
-  }, { rootMargin: '-40% 0px -50% 0px' });
+  function updateActiveLink(){
+    const atTop = window.scrollY <= 2;
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
 
-  sections.forEach(s => s && spy.observe(s));
+    // The active section is the last one whose top has passed 40% of the viewport.
+    // The first and last sections are too short to rely on that, so the page ends override it.
+    let current = 0;
+    sections.forEach((s, i) => {
+      if (s.getBoundingClientRect().top <= window.innerHeight * 0.4) current = i;
+    });
+    if (atBottom) current = sections.length - 1;
+    if (atTop) current = 0;
+
+    navLinks.forEach((a, i) => a.classList.toggle('active', i === current));
+  }
+
+  window.addEventListener('scroll', updateActiveLink, { passive: true });
+  window.addEventListener('resize', updateActiveLink);
+  window.addEventListener('load', updateActiveLink);
+  updateActiveLink();
 
   // ---------- Reveal on scroll ----------
   const revealEls = document.querySelectorAll('.reveal');
